@@ -1,0 +1,20 @@
+### Week 2
+
+***
+
+1. We agreed to work as teams of two, for each role, and each member chose a couple of them as the roles they’d like to take over
+2. We decided to use the Symfony framework, for full-stack web development, Angular framework for front-end mobile development, and MySQL for interacting with the databases
+3. We discussed on the main specific features & services that the application will have for both the students and the mentors
+4. We made the final role division for the editors of the group, managers, repo masters, testers, etc.
+
+
+### Week 1
+
+***
+
+1. We exchanged our contact numbers, created a Whatsapp group & introduced to each other, and decided that our main communication platforms will be Whatsapp and Google Meeting
+2. We decided to hold Team Meetings every Sunday at 15:00
+3. We discussed for various project ideas and agreed on building a web & mobile service for the “Mentorship Program” of Epoka University
+4. We elected Denada Rama as team captain
+5. We elaborated on different roles and what they’ll be responsible for
+6. We decided to be divided into two main subgroups: Web development team (Denada in charge) & Mobile development team (Natanael in charge)
