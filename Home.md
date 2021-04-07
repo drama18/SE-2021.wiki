@@ -1,4 +1,4 @@
-### Week 2
+### Week 2 - March 31, 2021
 
 ***
 
@@ -8,7 +8,7 @@
 4. We made the final role division for the editors of the group, managers, repo masters, testers, etc.
 
 
-### Week 1
+### Week 1 - March 28, 2021
 
 ***
 
