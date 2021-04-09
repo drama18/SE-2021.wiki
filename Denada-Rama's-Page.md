@@ -1,3 +1,12 @@
+### Week 3 - April 04, 2021
+
+***
+
+- I helped team members with installing Symfony and becoming familiar with its main features
+- I thought about what process models are best fit for our product and suggested to do a hybrid work with V model and RAD
+- I assigned the tasks for next week and divided the subgroups for filling the requirements specifications
+
+
 ### Week 2 - March 31, 2021
 
 ***
