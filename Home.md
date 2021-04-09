@@ -1,3 +1,15 @@
+### Week 3 - April 04, 2021
+
+***
+
+1. We made several meetings and installed Symfony on our devices, explained the main terms and created our first project.
+2. We became familiar with Symfony’s MVC structure & its services (Routes, Controllers, Entities, Views, Services, etc).
+3. We assigned to each member tutorials & assignments to complete within the 4th week.
+4. We decided that, next week, apart from continuing on studying Symfony, we’ll discuss the requirements of the product & try to create our first prototype.
+5. Regarding our product’s process model, we’re going with a combination of the V Model, since we want to emphasize on quality control & reliability, and Rapid Application Development, for component-based construction.
+
+
+
 ### Week 2 - March 31, 2021
 
 ***
