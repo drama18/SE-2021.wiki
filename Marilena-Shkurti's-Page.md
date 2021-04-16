@@ -1,3 +1,16 @@
+### Week 4 - April 14, 2021
+
+***
+- Met with a coordinator of CPAO and a developer of ICTCO at Epoka, to discuss the project's features and requirements
+- Worked on Requirement Specification in section 1 & 2 of project/service descriptions
+- Updated user characteristics after a discussion with the team leader.
+
+
+### Week 3 - April 04, 2021
+
+***
+- Studied Symfony's services, twig and doctrines
+
 ### Week 2 - March 31, 2021
 
 ***
