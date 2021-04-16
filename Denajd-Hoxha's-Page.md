@@ -1,3 +1,15 @@
+### Week 2 - April 14, 2021
+
+***
+
+- I worked on the first two sections of Requirement Specifications, specifically on Product Context, Assumptions & Constraints
+- I implemented some Symfony projects, like a to-do list and simple e-commerce to become more familiar with the framework and practice on examples
+
+### Week 3 - April 04, 2021
+
+***
+Nothing
+
 ### Week 2 - March 31, 2021
 
 ***
