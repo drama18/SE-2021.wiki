@@ -1,4 +1,15 @@
+### Week 4 - April 15, 2021
 
+***
+ 
+* I worked on data management and security.
+* Fullfil domain and functional requirements
+
+### Week 3 - April 4 , 2021
+
+***
+
+* Worked with the tutorials for symfony and doctrine.
 
 ### Week 2 - March 31, 2021
 
