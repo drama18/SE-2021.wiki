@@ -1,3 +1,12 @@
+### Week 4 - April 14, 2021
+
+***
+
+- I, along with Marilena, met with representatives of CPAO & ICTCO of Epoka and discussed the features of our project, specifically on how it will be coordinated, developed and maintained
+- I shared the information with other members of the team and discussed about the coordination of the service, whether advisors of the department are a better choice for managing the mentors
+- I overviewed the progress of the team on Requirement Specifications and found no need for changes up until now
+- I shared some of my projects built with Symfony for the students that are currently studying the framework
+
 ### Week 3 - April 04, 2021
 
 ***
