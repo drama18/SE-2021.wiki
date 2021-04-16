@@ -1,3 +1,14 @@
+## Week 4 - April 14, 2021
+***
+
+* I assisted and created user requirements, usability, performance and maintenance.
+* Also as Project Manager for the mobile app, studied the technology that will be used for the mobile app.
+
+## Week 3 - April 04, 2021
+***
+
+* As Project Manager for the mobile app, studied Angular and Ionic framework.
+
 ## Week 2 - March 31, 2021
 ***
 
