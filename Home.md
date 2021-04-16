@@ -1,3 +1,16 @@
+### Week 4 - April 14, 2021
+
+***
+
+1.	Denada and Marilena met with coordinators of CPAO at Epoka and one developer from ICTCO. Main discussions from the meeting were:
+* Details of how has the mentorship program been functioning & has been coordinated until now – We found out that the coordinators from the CPAO were the ones that randomly assigned students to any available mentor.
+* Debated whether it is a better solution if the advisors would become the coordinators of the mentors, since they’re the only ones that have access to students’ information & can fairly judge the capability of their students for teaching courses.
+* Discussed on what we had to be careful with, when it comes to respecting the privacy of the students and ensuring the security of the data during development.
+2.	Marilena & Denajd worked on sections 1 and 2 of Requirement Specifications, regarding summary and project description.
+3.	Natanael & Romario worked on most of Functional & Non-functional Requirements of the software, and after the next meeting, if all sections are overviewed and approved by all members, we’ll be able to post the first version of Requirement Specifications.
+4.	Denada gave next instructions on what features to focus for learning Symfony.
+
+
 ### Week 3 - April 04, 2021
 
 ***
