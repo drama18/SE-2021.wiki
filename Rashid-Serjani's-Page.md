@@ -1,3 +1,16 @@
+### Week 4 - April 14, 2021
+
+***
+
+<p>I worked with Symfony, learning the most important features like: controllers, twig files, doctrines, services, etc.</p>
+<p>I helped Denajd for details of product context and assumptions of the software in Requirement Specifications.</p>
+
+### Week 3 - April 04, 2021
+
+***
+
+<p>Nothing</p>
+
 ### Week 2 - March 31, 2021
 
 ***
