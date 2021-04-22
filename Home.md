@@ -1,3 +1,22 @@
+### Week 5 - April 19, 2021
+***
+
+1. We made a meeting and reviewed the Requirement Specification draft.
+* Natanael submitted the functional requirements of the document and Denada made final changes and added details to it.
+* Marilena and Denajd reviewed User Characteristics that needed elaboration
+* Romario submitted User Interface Requirements & Usability for the Non-functional section.
+* We decided to not include the rest of the non-functional requirements on the 1st draft because more specified details are needed based on the system’s construction and performance
+2.	We worked on User Scenarios for the Requirements document
+*	Marilena and Rashid came up with scenarios U1 – U11 for student cases
+*	Natanael and Denajd came up with scenarios A1 – A14 for mentor cases
+*	Denada reviewed and added extensions needed for each scenario
+3.	The sketches that were used to build the 1st prototype of the software had to be redrawn in a more representable way
+*	All members contributed to the sketches and design
+*	Marilena redrew Admin View
+*	Romario redrew Student View
+*	Denada built the prototype
+
+
 ### Week 4 - April 14, 2021
 
 ***
