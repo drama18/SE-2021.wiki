@@ -1,3 +1,8 @@
+### Week 5 - April 19, 2021
+***
+- I reviewed section 3.2.1 of non-functional requirements, as assigned by the leader, before final submission
+- I worked on half (7-8) of the user scenarios on the mentor section
+
 ### Week 4 - April 14, 2021
 
 ***
