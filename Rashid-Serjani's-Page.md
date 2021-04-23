@@ -1,3 +1,8 @@
+### Week 5 - April 19, 2021
+***
+<p> I reviewed section 3.2.3 of non-functional requirements and submitted my work</p>
+<p> I created user scenarios in the student section, together with Marilena
+
 ### Week 4 - April 14, 2021
 
 ***
