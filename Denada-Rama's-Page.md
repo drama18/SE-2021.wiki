@@ -1,3 +1,10 @@
+### Week 5 - April 19, 2021
+***
+- I received the functional requirements from Natanael, edited the work and added details and comments to the requirements that needed it
+- I divided the groups that worked on user scenarios & sketches
+- I reviewed the student & mentor scenarios that the members came up with, added the extensions for each scenario & edited the Requirement documentation
+- I finished the prototype that we had started since last week and uploaded the files in the repository
+
 ### Week 4 - April 14, 2021
 
 ***
