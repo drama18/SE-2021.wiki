@@ -1,3 +1,8 @@
+### Week 5 - April 19, 2021
+***
+- I worked on 11 user scenarios, from the student's perspective, with Rashid
+- I draw & uploaded all sketches of the Mentor view
+
 ### Week 4 - April 14, 2021
 
 ***
