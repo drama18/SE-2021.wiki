@@ -1,3 +1,15 @@
+### Week 7 - May 02, 2021 
+***
+1.	We discussed the non-functional requirements of the document and details to be implemented.
+Marilena and Denada were chosen to finish the document. Marilena updated Maintainability & System Interface, while Denada updated Performance, Security, Data management & Standards compliance.
+2.	We discussed the main use cases (extended) that should be elaborated on the project, based on all user scenarios we had previously come up with.
+Natanael and Romario wrote them and then created Use Case diagrams.
+3.	Based on the use cases, Denada and Marilena designed some of the Activity diagrams.
+
+### Week 6 
+***
+Midterm Week
+
 ### Week 5 - April 19, 2021
 ***
 
