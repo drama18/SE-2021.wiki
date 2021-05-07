@@ -1,3 +1,9 @@
+### Week 7 - May 02, 2021
+***
+- I worked on the rest of the non-functional requirements to update the document
+- I suggested the main use cases that we should include in the project
+- I created a part of the activity diagrams
+
 ### Week 5 - April 19, 2021
 ***
 - I received the functional requirements from Natanael, edited the work and added details and comments to the requirements that needed it
