@@ -1,6 +1,16 @@
+### Week 8 - May 12, 2021
+***
+1.	We discussed about re-organization of the non-functional requirements of the document and details to be implemented.
+We divided it into 3 main subcategories: Product Requirements, Organizational Requirements, and External Requirements.
+All non-functional requirements discussed up until now belonged to the Product category.
+2.	Marilena, Denada and Denajd discussed the extra Organizational & External Requirements and updated the document.
+3.	Natanael and the rest of the group were assigned the rest of the Behavioral diagrams: State, Sequence and Collaboration, and some of the DFDs. They requested a deadline extension up until the weekend to submit and discuss all the diagrams, so they will be updated later.
+4.	Denada worked on the ER diagram of the database.
+
+
 ### Week 7 - May 02, 2021 
 ***
-1.	We discussed the non-functional requirements of the document and details to be implemented.
+1.	We discussed the non-functional requirements of the document and the details to be implemented.
 Marilena and Denada were chosen to finish the document. Marilena updated Maintainability & System Interface, while Denada updated Performance, Security, Data management & Standards compliance.
 2.	We discussed the main use cases (extended) that should be elaborated on the project, based on all user scenarios we had previously come up with.
 Natanael and Romario wrote them and then created Use Case diagrams.
