@@ -1,3 +1,9 @@
+### Week 8 - May 12, 2021
+***
+- I gave general instructions on the non-functional requirements organization and then updated the work done by Marilena and Denajd regarding Organizational and External Requirements
+- I worked with the ER diagram of the database of the system
+- I will check and upload the diagrams designed by the rest of the group when they are submitted by the end of the week
+
 ### Week 7 - May 02, 2021
 ***
 - I worked on the rest of the non-functional requirements to update the document
