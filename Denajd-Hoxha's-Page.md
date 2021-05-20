@@ -1,3 +1,22 @@
+### Week 9 - May 17, 2021
+***
+- I worked with two other members on Structural diagrams, specifically Class and Object diagrams
+- I uploaded the activity diagrams & the class diagrams that I designed to the repository after the group discussion
+
+### Week 8 - May 12, 2021
+***
+- I did a little study on non-functional requirements and wrote some of the Organizational & External Requirements for the new draft of the document
+- I studied UML diagrams and designed some of the activity and use case diagrams
+- I worked on back-end with Symfony to prepare and start working on the final project
+
+### Week 7 - May 02, 2021
+***
+- Nothing
+
+### Week 6
+***
+- Midterm week
+
 ### Week 5 - April 19, 2021
 ***
 - I reviewed section 3.2.1 of non-functional requirements, as assigned by the leader, before final submission
