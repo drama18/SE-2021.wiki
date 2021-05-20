@@ -1,3 +1,17 @@
+### Week 8 - May 12, 2021
+***
+<p> I studied UML Behavioral diagrams
+<p> I designed a part of the Interaction diagrams (Sequence and Collaboration)
+<p> I worked on Data Flow diagrams, assisting Natanael
+
+### Week 7 - May 02, 2021
+***
+<p> Nothing
+
+### Week 6
+***
+<p> Midterms
+
 ### Week 5 - April 19, 2021
 ***
 <p> I reviewed section 3.2.3 of non-functional requirements and submitted my work</p>
