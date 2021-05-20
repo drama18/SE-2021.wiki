@@ -18,7 +18,7 @@
 ***
 
 
-*Midterm exams
+* Midterm exams
 
 ### Week 5 - April 19, 2021
 
