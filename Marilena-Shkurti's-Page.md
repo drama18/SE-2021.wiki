@@ -1,4 +1,14 @@
-### Week 5 - April 19, 2021
+### Week 8 - May 12, 2021 
+***
+-  I worked with Denada and Denajd this week for the Organizational & External Requirements. 
+-  I studied security bundles and other backend functions of symfony.
+
+### Week 7 - May 02, 2021 
+***
+- After the discussion i had to update Maintainability & System Interface.
+- Together with Denada we designed some of the Activity diagrams.
+
+### Week 5 - April 19, 2021 
 ***
 - I worked on 11 user scenarios, from the student's perspective, with Rashid
 - I draw & uploaded all sketches of the Mentor view
