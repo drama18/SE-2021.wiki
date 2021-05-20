@@ -5,6 +5,7 @@
 
 * We discussed the re-organization of the non-functional requirements of the document.
 * I and some members of the group got assigned to to create the remaining Behavioral diagrams.
+* I have studied backend Symfony functions.
 
 ### Week 7 - May 02, 2021
 
