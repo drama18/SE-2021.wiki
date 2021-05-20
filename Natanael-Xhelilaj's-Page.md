@@ -1,3 +1,26 @@
+## Week 8 - May 12, 2021
+***
+
+* We discussed re-organization of the non-functional requirements of the document.
+* I and a part of the group got assigned to create the rest of the Behavioral diagrams.
+
+## Week 7 - May 02, 2021
+***
+
+* We discussed the main use cases that should be elaborated on in the project.
+* I in collaboration with Romario created Use Case diagrams.
+
+## Week 6
+***
+
+* It was the midterm week.
+
+## Week 5 - April 19, 2021
+***
+
+* I submitted the functional requirements.
+* I came up with some scenarios from the mentor cases.
+
 ## Week 4 - April 14, 2021
 ***
 
