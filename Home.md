@@ -1,3 +1,10 @@
+### Week 9 - May 17, 2021
+***
+1.	We discussed what the main entities and processes should be defined for DFD diagrams. Then, we worked on 3 of them, from Level 0 through 2.
+2.	We divided the diagrams on groups of two (Structural diagrams), to be worked on continuously for the next couple weeks. Denada and Marilena will design Class and Object diagrams, while Natanael and Romario will design Deployment and Implementation diagrams.
+3.	We started on front-end development, divided in two groups: Denada, Marilena and Rashid started working on Web front-end, finishing all mentor webpages. Natanael, Romario and Denajd started designing mobile front-end with similar functionalities. The main framework being used is Bootstrap.
+
+
 ### Week 8 - May 12, 2021
 ***
 1.	We discussed about re-organization of the non-functional requirements of the document and details to be implemented.
