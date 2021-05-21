@@ -1,7 +1,7 @@
 ### Week 9 - May 17, 2021
 ***
 - I worked with two other members on Structural diagrams, specifically Class and Object diagrams
-- I uploaded the activity diagrams & the class diagrams that I designed to the repository after the group discussion
+- I uploaded the activity diagrams that I designed to the repository after the group discussion
 
 ### Week 8 - May 12, 2021
 ***
