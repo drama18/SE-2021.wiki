@@ -1,3 +1,10 @@
+### Week 11 - May 31, 2021
+***
+1.	We discussed and decided to refactor all Activity Diagrams, as well as add Swimlane types. Marilena and Denajd were responsible for it. Based on Use Cases and Activity diagrams, we then recreated State diagrams with the specified changes. Sequence & Collaboration diagrams needed further implementation, so Denada took over the rest of the work.
+2.	WebApp group dealt with the database implementation. We referred to the ERD that we had previously designed, and decided to use data entities for database implementation, since it will be static.
+3.	MobileApp Group also started to implement the database. We thought it would be better to use separate databases during implementation period, since we may need to reboot it for updating and the other group’s work would be unnecessarily affected.
+
+
 ### Week 10 - May 23, 2021
 ***
 1.	We worked on the final User Interface designs for both web and mobile application. Same as last week, we were divided in two groups of three members, and worked accordingly to the remaining mentor pages and started on the student pages. We decided to go with the same theme as we chose for the prototype, with minor changes.
