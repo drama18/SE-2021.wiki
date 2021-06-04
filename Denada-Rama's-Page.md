@@ -1,3 +1,19 @@
+### Week 11, May 31, 2021
+***
+- I reviewed Activity & Swimlane diagrams that were submitted
+- I took over to do some final touches for Sequence & Collaboration diagrams
+- I started the database implementation of the WebApp in Symfony
+
+### Week 10 - May 23, 2021
+***
+- I finished up the rest of the UI Student Design pages 
+- I implemented the Symfony project and finished almost all twig file conversion, together with Marilena and Denajd
+
+### Week 9 - May 17, 2021
+***
+- I worked on DFD Diagram of level 1 and pointed out the main process ad entities that the other two group members should focus on
+- I started UI design with Booststrap for the WebApp and was responsible for most of the Mentor pages
+
 ### Week 8 - May 12, 2021
 ***
 - I gave general instructions on the non-functional requirements organization and then updated the work done by Marilena and Denajd regarding Organizational and External Requirements
