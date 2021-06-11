@@ -1,3 +1,10 @@
+### Week 12 - June 06, 2021
+***
+1.	Regarding the design of diagrams, we finished State and Collaboration diagrams and uploaded them.
+2.	Next we discussed the Class diagram to be implemented, which was later used for code as well. We created the Class and 3 Object diagrams related to it.
+3.	WebApp and MobileApp groups worked in parallel in making the mentor and student pages functional and retrieving real data from the populated database.
+4. We also focused on giving proper priviledges to anon users, students and mentors.
+
 ### Week 11 - May 31, 2021
 ***
 1.	We discussed and decided to refactor all Activity Diagrams, as well as add Swimlane types. Marilena and Denajd were responsible for it. Based on Use Cases and Activity diagrams, we then recreated State diagrams with the specified changes. Sequence & Collaboration diagrams needed further implementation, so Denada took over the rest of the work.
