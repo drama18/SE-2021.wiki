@@ -2,7 +2,7 @@
 ***
 
 * We finished State and Collaboration diagrams.
-* Romario, Denajd and I worked on the back-end, mainly on the mentor's api services.
+* Romario, Denajd and I worked on the MobileApp back-end, mainly on the mentor's api services.
 
 ## Week 11 - May 31, 2021
 ***
