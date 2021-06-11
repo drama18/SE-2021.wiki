@@ -1,3 +1,13 @@
+### Week 11 - May 31, 2021
+***
+- I designed Swimlane and Activity diagrams, together with Marilena
+- I studied and helped implementing the database and doctrine queries for MobileApp backend programming
+
+### Week 10 - May 23, 2021
+***
+- I helped with UI design for Mobile app
+
+
 ### Week 9 - May 17, 2021
 ***
 - I worked with two other members on Structural diagrams, specifically Class and Object diagrams
