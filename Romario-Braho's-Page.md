@@ -1,4 +1,4 @@
-###Week 12 - June 06, 2021
+### Week 12 - June 06, 2021
 
 ***
 
@@ -7,7 +7,7 @@
 * Natanael Denajd and I worked on the MobileApp back-end, mainly on the mentor's api services.
 
 
-###Week 11 - May 31, 2021
+### Week 11 - May 31, 2021
 
 ***
 
@@ -15,7 +15,7 @@
 * Me Natael and Denajd started implementing the database.
 * We also finished the student's front-end design and created all the pages for the student in Angular.
 
-###Week 10 - May 23, 2021
+### Week 10 - May 23, 2021
 
 ***
 
