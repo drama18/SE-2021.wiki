@@ -1,3 +1,18 @@
+### Week 11 - May 31, 2021
+***
+<p>I designed some of the Activity diagrams, together with Denajd
+<p>I helped with the database implementation for WebApp under Denada's supervision
+
+### Week 10 - May 23, 2021
+***
+<p>I worked on student and security UI design for WebApp
+<p>I joined the group for implementing the Symfony project and started with rearrangement of twig files
+
+### Week 9 - May 17, 2021
+***
+<p>I helped on DFD diagram implementation
+<p>I helped with mentor User Interface design for web application
+
 ### Week 8 - May 12, 2021
 ***
 <p> I studied UML Behavioral diagrams
