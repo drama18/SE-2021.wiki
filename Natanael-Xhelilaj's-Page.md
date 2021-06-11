@@ -1,3 +1,30 @@
+## Week 12 - June 06, 2021
+***
+
+* We finished State and Collaboration diagrams.
+* Romario, Denajd and I worked on the back-end, mainly on the mentor's api services.
+
+## Week 11 - May 31, 2021
+***
+
+* Romario, Denajd and I started implementing the database.
+* In absence of the backend we created fake backend services in Angular to finish the frontend implementation for the mentor pages.
+* We also finished the student's front-end design and created all the pages for the student in Angular.
+
+## Week 10 - May 23, 2021
+***
+
+* Romario, Denajd and I continued designing and perfecting the User Interface for the mobile App.
+* We researched on the packages that we will need for this App.
+* We finished the mentor's front-end design and created all the pages for the mentor in Angular.
+
+## Week 9 - May 17, 2021
+***
+
+* We worked on DFD diagrams.
+* Romario and I will design Deployment and Implementation diagrams.
+* Romario, Denajd and I started designing mobile front-end using Ionic 4 and Angular and Bootstrap.
+
 ## Week 8 - May 12, 2021
 ***
 
