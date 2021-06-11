@@ -1,3 +1,9 @@
+### Week 12, June 06, 2021
+***
+- I finished some of the Sequence & Collaboration diagrams and uploaded the files
+- I reviewed Class diagram and Object diagrams
+- I further worked on WebApp code implementation and monitored Marilena's and Denajd's work.
+
 ### Week 11, May 31, 2021
 ***
 - I reviewed Activity & Swimlane diagrams that were submitted
