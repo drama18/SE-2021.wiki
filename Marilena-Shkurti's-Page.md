@@ -1,3 +1,21 @@
+ ### Week 12 - June 6, 2021 
+***
+-  I worked on the implementation of WebApp code under Denada's supervision. 
+
+### Week 11 - May 31, 2021 
+***
+-  Denajd and i designed Swimlane and Activity diagrams.
+-  I helped with the database implementation for WebApp.
+
+### Week 10 - May 23, 2021 
+***
+-  I helped with the implementation of the Symfony project and the re-organisation of twig files.  
+
+### Week 9 - May 17, 2021 
+***
+-  I worked with Denajd and Denada on Class and Object diagrams.  
+-  This week started working on Web front-end.
+
 ### Week 8 - May 12, 2021 
 ***
 -  I worked with Denada and Denajd this week for the Organizational & External Requirements. 
