@@ -4,7 +4,7 @@
 
 
 * We finished State and Collaboration diagrams.
-* Natanael Denajd and I worked on the MobileApp back-end, mainly on the mentor's api services.
+* Me and Natanael worked on the Mobile-App backend.
 
 
 ### Week 11 - May 31, 2021
@@ -13,15 +13,14 @@
 
 
 * Me Natael and Denajd started implementing the database.
-* We also finished the student's front-end design and created all the pages for the student in Angular.
+* I helped Natanael to finish the student front-end design and create all the pages in Angular.
 
 ### Week 10 - May 23, 2021
 
 ***
 
 
-* Natael Denajd and I continued designing and perfecting the User Interface for the mobile App.
-* We researched on the packages that we will need for this App.
+* Me, Natanael and Denajd continued working on the User interface.
 * We finished the mentor's front-end design and created all the pages for the mentor in Angular.
 
 ### Week 9 - May 17, 2021
@@ -30,8 +29,8 @@
 
 
 * We worked on DFD diagrams.
-* Me and Natanael will design Deployment and Implementation diagrams.
-* Me ,Natanael and Denajd started designing mobile front-end using Ionic 4 and Angular and Bootstrap.
+* Natanael and I have to design Deployment and Implementation diagrams.
+* Me ,Natanael and Denajd started designing mobile front-end.
 
 ### Week 8 - May 12, 2021
 
@@ -39,7 +38,7 @@
 
 
 * We discussed the re-organization of the non-functional requirements of the document.
-* I and some members of the group got assigned to to create the remaining Behavioral diagrams.
+* Me and some other members of the groupgot assigned to do the rest of the Behavioral diagrams.
 * I have studied backend Symfony functions.
 
 ### Week 7 - May 02, 2021
@@ -48,7 +47,7 @@
 
 
 * We discussed the main use cases that should be elaborated on in the project.
-* I in collaboration with Natanael and created Use Case diagrams.
+* Me and Natanael worked on the Use Case diagrams
 ### Week 6
 
 ***
@@ -75,7 +74,7 @@
 
 ***
 
-* Worked with the tutorials for symfony and doctrine.
+* Worked with the tutorials for symfony,angular and doctrine.
 
 ### Week 2 - March 31, 2021
 
@@ -91,4 +90,4 @@
 
 * I introduced myself to the members of the group.
 * I gave my ideas for the project.
-* I asked for the work distribution and responsibilities.
+* I asked for my responsibilities in the group.
