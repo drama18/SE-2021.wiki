@@ -1,3 +1,12 @@
+### Week 13 - June 13, 2021
+***
+1.	With this week being the last, we focused on finishing the back-end of both our applications. Denada and Natanael handled the code implementation.
+2.	We designed Component and Deployment diagrams.
+3.	We worked on our Gantt chart and network analysis, as well as discussed the entire project planning.
+4.	We deployed all the diagrams in the final documentation and re-structured the Software Design & Software Implementation sections.
+5.	We prepared for our final presentation.
+
+
 ### Week 12 - June 06, 2021
 ***
 1.	Regarding the design of diagrams, we finished State and Collaboration diagrams and uploaded them.
